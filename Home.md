@@ -8,14 +8,18 @@ register this plugin if decorate the reply methon named 'markdown' and optional 
 
 now you can use the `markdown` methon from reply object from route.
 
-`fastify.get('/',(req,reply)=>{
+```javascript
+fastify.get('/',(req,reply)=>{
     const markedString = reply.markdown(string or path here);
     reply.send(...)
-});`
+});
+```
 
 if the param 'md' is a file path,it return async,so you can using fastify's async syntax.
 
-`fastify.get('/',async (req,reply)=>{
+```javascript
+fastify.get('/',async (req,reply)=>{
     const markedString = await reply.markdown(string or path here);
     return markedString;
-});`
+});
+```
