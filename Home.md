@@ -15,4 +15,7 @@ now you can use the `markdown` methon from reply object from route.
 
 if the param 'md' is a file path,it return async,so you can using fastify's async syntax.
 
-
+`fastify.get('/',async (req,reply)=>{
+    const markedString = await reply.markdown(string or path here);
+    return markedString;
+});`
