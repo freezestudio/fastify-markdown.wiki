@@ -12,7 +12,7 @@ now you can use the `markdown` methon from reply object from route.
 
 ```javascript
 fastify.get('/',(req,reply)=>{
-    const markedString = reply.markdown(string or path here);
+    const markedString = reply.markdown(/* string or path here */);
     reply.send(...)
 });
 ```
