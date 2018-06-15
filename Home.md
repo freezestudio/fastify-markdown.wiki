@@ -21,7 +21,7 @@ if the param 'md' is a file path,it return async,so you can using fastify's asyn
 
 ```javascript
 fastify.get('/',async (req,reply)=>{
-    const markedString = await reply.markdown(string or path here);
+    const markedString = await reply.markdown(/* string or path here */);
     return markedString;
 });
 ```
